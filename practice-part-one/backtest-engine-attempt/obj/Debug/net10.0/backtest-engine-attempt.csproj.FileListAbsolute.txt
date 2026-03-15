@@ -1,0 +1,14 @@
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/bin/Debug/net10.0/backtest-engine-attempt
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/bin/Debug/net10.0/backtest-engine-attempt.deps.json
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/bin/Debug/net10.0/backtest-engine-attempt.runtimeconfig.json
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/bin/Debug/net10.0/backtest-engine-attempt.dll
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/bin/Debug/net10.0/backtest-engine-attempt.pdb
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/obj/Debug/net10.0/backtest-engine-attempt.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/obj/Debug/net10.0/backtest-engine-attempt.AssemblyInfoInputs.cache
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/obj/Debug/net10.0/backtest-engine-attempt.AssemblyInfo.cs
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/obj/Debug/net10.0/backtest-engine-attempt.csproj.CoreCompileInputs.cache
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/obj/Debug/net10.0/backtest-engine-attempt.dll
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/obj/Debug/net10.0/refint/backtest-engine-attempt.dll
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/obj/Debug/net10.0/backtest-engine-attempt.pdb
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/obj/Debug/net10.0/backtest-engine-attempt.genruntimeconfig.cache
+/Users/ansh/repos/dotnet-practice-001/practice-part-one/backtest-engine-attempt/obj/Debug/net10.0/ref/backtest-engine-attempt.dll
